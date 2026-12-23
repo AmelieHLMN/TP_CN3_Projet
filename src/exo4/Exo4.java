@@ -54,7 +54,7 @@ public class Exo4 {
         //affichage du tableau
         int i;
         System.out.println("Voici les intervalles :");
-        for (i = 0; i <= tabl.length; i++) {
+        for (i = 0; i < tabl.length; i++) {
             System.out.println((i + 1) + " - [" + tabl[i][0] + "," + tabl[i][1] + "]");
         }
         System.out.println();
@@ -65,15 +65,16 @@ public class Exo4 {
         int[][] tabTemp;
         int nb1 = tabl.length + 1;
 
-        tabl = new int[nb1][2];
+        tabTemp = new int[nb1][2];
         System.out.println("Vous avez choisi d'ajouter un intervalle");
         for (int i = 0; i < nb1 - 1; i++) {
-            tabl[i] = tabl[i];
+            tabTemp[i][0] = tabl[i][0];
+            tabTemp[i][1] = tabl[i][1];
         }
         System.out.println("Quel est le nouvel intervalle ?");
-        proc1(tabl, nb1 - 1);
-        proc3(tabl);
-        return tabl;
+        proc1(tabTemp, nb1 - 1);
+        proc3(tabTemp);
+        return tabTemp;
     }
 
     public static void main(String[] args) {
