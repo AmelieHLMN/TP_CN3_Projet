@@ -5,6 +5,8 @@
  */
 package exo4;
 
+import java.util.Scanner;
+
 /**
  *
  * @author mrgoncalves
@@ -14,7 +16,7 @@ public class Exo4 {
     public static int menu() {
         //choix d'une opération
         Scanner sc;
-        rep;
+        int rep;
         sc = new Scanner(System.in);
         sc = null;
         System.out.println("Que voulez vous faire ?");
@@ -53,7 +55,7 @@ public class Exo4 {
         int i;
         System.out.println("Voici les intervalles :");
         for (i = 0; i <= tabl.length; i++) {
-            System.out.println((i + 1) + " - [" + tab[i][0] + "," + tab[i][1] + "]");
+            System.out.println((i + 1) + " - [" + tabl[i][0] + "," + tabl[i][1] + "]");
         }
         System.out.println();
     }
@@ -75,7 +77,7 @@ public class Exo4 {
     }
 
     public static void main(String[] args) {
-        int nb
+        int nb;
         int tab[][];
         int rep;
         Scanner sc;
