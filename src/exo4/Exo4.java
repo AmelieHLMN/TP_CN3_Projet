@@ -10,7 +10,7 @@ import java.util.Scanner;
 
 /**
  *
- * @auteur mrgoncalves
+ * @author mrgoncalves
  */
 public class Exo4 {
 
@@ -29,7 +29,7 @@ public class Exo4 {
         //saisie d'un intervalle
         tabl[ind][0] = sc.nextInt();
         tabl[ind][1] = sc.nextInt();
-        if (tabl[ind][0] > tabl[ind][1])
+        while (tabl[ind][0] > tabl[ind][1])
         {
             System.out.println("Erreur. Recommencer :");
             tabl[ind][0] = sc.nextInt();
@@ -94,6 +94,7 @@ public class Exo4 {
                 default -> System.out.println("Choix non valide");
             }
         }
+        sc.close();
     }  
 
    
